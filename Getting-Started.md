@@ -1,5 +1,3 @@
-<h1 align="center">Getting Started </h1>
-
 Siga os passos abaixo para que seja possível executar o projeto corretamente.
 
 1.Abra o console (CMD)
