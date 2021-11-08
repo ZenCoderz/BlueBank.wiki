@@ -10,4 +10,4 @@ Siga os passos abaixo para que seja possível executar o projeto corretamente.
 
 5.Execute o comando: <pre>$ ./mvnw spring-boot:run</pre>
 
-6.Depois de iniciado, poderá acessar pela URL <a href="http://localhost:8080/api/swagger-ui/#/">Bluebank</a>
+6.Depois de iniciado, poderá acessar pela URL <a href="http://localhost:8080/api/swagger-ui/index.html?configUrl=/api/v3/api-docs/swagger-config#/">Bluebank</a>
