@@ -10,8 +10,10 @@ Siga os passos abaixo para que seja possível executar o projeto corretamente.
 
 5.Altere a url do Banco de dados da application-dev.properties
 
-6.Execute o comando: <pre>$ mvn clean install</pre>
+6.Altere a url do Banco de dados da application-test.properties
 
-7.Execute o comando: <pre>$ ./mvnw spring-boot:run</pre>
+7.Execute o comando: <pre>$ mvn clean install</pre>
 
-8.Depois de iniciado, poderá acessar pela URL <a href="http://localhost:8080/api/swagger-ui/index.html?configUrl=/api/v3/api-docs/swagger-config#/">Bluebank</a>
+8.Execute o comando: <pre>$ ./mvnw spring-boot:run</pre>
+
+9.Depois de iniciado, poderá acessar pela URL <a href="http://localhost:8080/api/swagger-ui/index.html?configUrl=/api/v3/api-docs/swagger-config#/">Bluebank</a>
